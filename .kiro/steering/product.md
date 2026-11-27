@@ -14,7 +14,9 @@ Es un **sitio estático** que reúne:
   aprendizaje de las vocales y la lectura en primera infancia.
 - Material de cursos (por ejemplo, "Maestros, infancias y contextos"), organizado
   por fases. Cada fase es un informe de resultados de actividad con evidencias
-  (cartografías, análisis de la problemática y un video resumen).
+  (cartografías, análisis de la problemática y un video resumen). Algunas entradas
+  del curso (como "Simulación") son páginas más simples que solo muestran una tabla
+  de enlaces a documentos.
 
 ## Público objetivo
 
@@ -41,6 +43,9 @@ en inglés siguiendo la convención existente.
 - **Contenido dirigido por datos.** Las fases de los cursos se construyen pasando
   datos (JSON en `src/data/json/Maestros/`) a componentes reutilizables; evita
   duplicar markup entre fases.
+- **Footer siempre al fondo.** El Layout usa `flex flex-col min-h-screen` +
+  `flex-1` en el `<main>` para garantizar que el footer ocupe el borde inferior
+  de la ventana en páginas con poco contenido. No revertir este patrón.
 
 ## Contexto de trabajo
 

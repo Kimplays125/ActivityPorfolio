@@ -1,0 +1,21 @@
+{
+  "tableData": {
+    "columns": ["Actividad", "Enlace"],
+    "rows": [
+      [
+        "Simulación — Documento 1",
+        {
+          "label": "Abrir PDF",
+          "href": "/ActivityPorfolio"
+        }
+      ],
+      [
+        "Simulación — Documento 2",
+        {
+          "label": "Abrir PDF",
+          "href": "/ActivityPorfolio"
+        }
+      ]
+    ]
+  }
+}
