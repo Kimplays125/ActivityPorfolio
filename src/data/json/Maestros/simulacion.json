@@ -3,17 +3,17 @@
     "columns": ["Actividad", "Enlace"],
     "rows": [
       [
-        "Simulación — Documento 1",
+        "Asistente",
         {
-          "label": "Abrir PDF",
-          "href": "/ActivityPorfolio"
+          "label": "Anexo 1",
+          "href": "https://drive.google.com/file/d/1tRtE2BKauY1vnSBLNAP3Rf1HSMjgiEFc/view?usp=sharing"
         }
       ],
       [
-        "Simulación — Documento 2",
+        "Justificación",
         {
-          "label": "Abrir PDF",
-          "href": "/ActivityPorfolio"
+          "label": "Anexo 2",
+          "href": "https://drive.google.com/file/d/1WwietUwSQ7FPQsbRkc86LJ9UaQojRfct/view?usp=sharing"
         }
       ]
     ]
