@@ -1,4 +1,3 @@
-
 {
   "tableData": {
     "columns": ["Actividad", "Enlace"],
@@ -7,7 +6,8 @@
         "Diario de campo",
         {
           "label": "Abrir documento",
-          "href": "https://docs.google.com/document/d/1gcA01s6w7SC2HxvKZ5b6tMweF03qZBHM/edit?usp=sharing&ouid=104314378741176562991&rtpof=true&sd=true"     }
+          "href": "https://docs.google.com/document/d/18339yJ0AD5I7Eg8XEHemGGa_GmiaKQg_/edit?usp=sharing&ouid=104314378741176562991&rtpof=true&sd=true"
+        }
       ]
     ]
   },
@@ -22,35 +22,27 @@
         "alt": "Evidencia fotográfica de la actividad"
       },
       "groupCartography": {
-        "title": "Cartografía Grupal",
-        "description": "Socialización de cartografías individuales.",
+        "title": "Territorio",
+        "description": "Colegio Nuestra Señora de Belén.",
         "images": [
           {
-            "src": "/ActivityPorfolio/images/cartografia-fase-3.webp",
-            "alt": "Cartografías grupales"
-          },
-          {
-            "src": "/ActivityPorfolio/images/cuadro-fase-3.webp",
-            "alt": "Cuadro de análisis de la cartografía"
+            "src": "/ActivityPorfolio/images/territorio.webp",
+            "alt": "Lectura del territorio — Colegio Nuestra Señora de Belén"
           }
         ]
       },
       "problematic": {
-        "title": "Análisis general de la problemática",
-        "description": "La cartografía evidencia la importancia de fortalecer los entornos protectores del Colegio Nuestra Señora de Belén, prestando especial atención a las posibles zonas de riesgo identificadas en el territorio y a las condiciones de acompañamiento y seguridad de los niños y las niñas. Por ello, se considera fundamental promover acciones conjuntas entre las familias, la institución educativa y la comunidad para prevenir riesgos, mejorar las condiciones del entorno y favorecer el desarrollo integral de la infancia.",
+        "title": "Un territorio que nos cuida e incluye: construyendo juntos espacios seguros para todos",
+        "description": "La experiencia se desarrolló en la Institución Educativa Nuestra Señora de Belén, a partir de la lectura y reconocimiento del territorio. Durante una jornada completa, realizamos una observación del entorno educativo, con más de 35 participantes de diferentes edades, para identificar necesidades relacionadas con la inclusión, los recursos pedagógicos y el acompañamiento docente. La experiencia se centró en la observación y reflexión; no se realizaron talleres ni actividades directas con los niños y las niñas. Entre los principales hallazgos identificamos la escasez de materiales pedagógicos y la necesidad de fortalecer los conocimientos docentes para orientar los PIAR.",
         "steps": [
-          "Azul claro – Familia, comunidad y redes sociales: representa las viviendas, los comercios y los espacios de interacción comunitaria. Se destaca la necesidad de fortalecer la participación familiar y la articulación entre la comunidad y la institución educativa para garantizar el acompañamiento y la protección infantil.",
-          "Verde – Salud y nutrición: permite reflexionar sobre la importancia de los ambientes saludables, la higiene, la alimentación y el bienestar infantil. Es necesario promover hábitos saludables y verificar las condiciones ambientales que pueden influir en el desarrollo de los niños y las niñas.",
-          "Naranja – Proceso pedagógico: se relaciona con las prácticas educativas y las dinámicas del entorno. Se resalta la importancia de promover experiencias pedagógicas vinculadas con la convivencia, el reconocimiento del territorio y la prevención de riesgos.",
-          "Morado – Talento humano: representa el componente relacionado con las personas que participan en los procesos educativos. Se identifica la importancia de fortalecer la comunicación, el trabajo colaborativo y las responsabilidades compartidas en el cuidado de la infancia.",
-          "Amarillo – Ambientes educativos y protectores: permite analizar los espacios donde los niños y las niñas interactúan y se desarrollan. La presencia de vías y construcciones hace necesario prestar atención a la seguridad, la supervisión adulta y la prevención de posibles riesgos.",
-          "Rojo – Administrativo y de gestión: se relaciona con la organización y la coordinación institucional. Se destaca la necesidad de fortalecer la identificación, el seguimiento y la atención de situaciones que puedan afectar la seguridad y el bienestar infantil."
+          "Propósito: Reconocer las necesidades y oportunidades de mejora del entorno educativo para fortalecer la inclusión, el acompañamiento docente y la construcción de espacios seguros y participativos.",
+          "Reflexión: Observar el territorio nos permite comprender sus realidades y reconocer qué podemos mejorar. Como docentes, tenemos el compromiso de promover una educación que valore las diferencias y brinde oportunidades de aprendizaje para todos los niños y las niñas."
         ]
       },
       "video": {
         "title": "Resumen audiovisual",
         "description": "Video descriptivo con el desarrollo y los principales momentos de la actividad.",
-        "youtubeUrl": "https://www.youtube.com/embed/y4XeyVejoio?si=Dtg86_WZEQ0aiRbg"
+        "youtubeUrl": "https://www.youtube.com/embed/ghKqSWovW1E"
       }
     }
   }
