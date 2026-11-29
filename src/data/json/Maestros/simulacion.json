@@ -1,0 +1,21 @@
+{
+  "tableData": {
+    "columns": ["Actividad", "Enlace"],
+    "rows": [
+      [
+        "Asistente",
+        {
+          "label": "Anexo 1",
+          "href": "https://drive.google.com/file/d/1tRtE2BKauY1vnSBLNAP3Rf1HSMjgiEFc/view?usp=sharing"
+        }
+      ],
+      [
+        "Justificación",
+        {
+          "label": "Anexo 2",
+          "href": "https://drive.google.com/file/d/1WwietUwSQ7FPQsbRkc86LJ9UaQojRfct/view?usp=sharing"
+        }
+      ]
+    ]
+  }
+}

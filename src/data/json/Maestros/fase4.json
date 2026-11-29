@@ -1,0 +1,49 @@
+{
+  "tableData": {
+    "columns": ["Actividad", "Enlace"],
+    "rows": [
+      [
+        "Diario de campo",
+        {
+          "label": "Abrir documento",
+          "href": "https://docs.google.com/document/d/18339yJ0AD5I7Eg8XEHemGGa_GmiaKQg_/edit?usp=sharing&ouid=104314378741176562991&rtpof=true&sd=true"
+        }
+      ]
+    ]
+  },
+  "activityInfo": {
+    "title": "Informe de Resultados de Actividades",
+    "description": "Resumen consolidado de las actividades realizadas, los resultados obtenidos y las evidencias recopiladas durante el desarrollo de la actividad.",
+    "evidence": {
+      "socialCartography": {
+        "title": "Cartografía Social",
+        "description": "Registro visual de la actividad realizada durante la jornada.",
+        "src": "/ActivityPorfolio/images/infografia-fase-3.webp",
+        "alt": "Evidencia fotográfica de la actividad"
+      },
+      "groupCartography": {
+        "title": "Territorio",
+        "description": "Colegio Nuestra Señora de Belén.",
+        "images": [
+          {
+            "src": "/ActivityPorfolio/images/territorio.webp",
+            "alt": "Lectura del territorio — Colegio Nuestra Señora de Belén"
+          }
+        ]
+      },
+      "problematic": {
+        "title": "Un territorio que nos cuida e incluye: construyendo juntos espacios seguros para todos",
+        "description": "La experiencia se desarrolló en la Institución Educativa Nuestra Señora de Belén, a partir de la lectura y reconocimiento del territorio. Durante una jornada completa, realizamos una observación del entorno educativo, con más de 35 participantes de diferentes edades, para identificar necesidades relacionadas con la inclusión, los recursos pedagógicos y el acompañamiento docente. La experiencia se centró en la observación y reflexión; no se realizaron talleres ni actividades directas con los niños y las niñas. Entre los principales hallazgos identificamos la escasez de materiales pedagógicos y la necesidad de fortalecer los conocimientos docentes para orientar los PIAR.",
+        "steps": [
+          "Propósito: Reconocer las necesidades y oportunidades de mejora del entorno educativo para fortalecer la inclusión, el acompañamiento docente y la construcción de espacios seguros y participativos.",
+          "Reflexión: Observar el territorio nos permite comprender sus realidades y reconocer qué podemos mejorar. Como docentes, tenemos el compromiso de promover una educación que valore las diferencias y brinde oportunidades de aprendizaje para todos los niños y las niñas."
+        ]
+      },
+      "video": {
+        "title": "Resumen audiovisual",
+        "description": "Video descriptivo con el desarrollo y los principales momentos de la actividad.",
+        "youtubeUrl": "https://www.youtube.com/embed/ghKqSWovW1E"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+---
+import ActivityContent from "../../../components/ActivityContent.astro";
+import Layout from "../../../layouts/Layout.astro";
+import fase4 from "../../../data/json/Maestros/fase4.json";
+---
+
+<Layout>
+	<ActivityContent activity={fase4.activityInfo} tableData={fase4.tableData} />
+</Layout>

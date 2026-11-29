@@ -29,6 +29,9 @@ academic-porfolio/
 - `Layout.astro` (en `src/layouts`): envoltorio de todas las páginas. Renderiza
   `<head>`, `Header`, un único `<main>` con `<slot />`, `Footer` y el fondo decorativo.
   **Recibe `headerNavigation` por props.**
+  El `<body>` usa `flex flex-col min-h-screen` y el `<main>` tiene `flex-1` para
+  que el footer siempre quede anclado al fondo de la ventana, independientemente
+  del alto del contenido.
 - `Header.astro` / `Footer.astro`: cabecera con navegación y pie.
 - `AboutMe.astro`: sección de presentación; recibe `profile` (tipo `Profile`).
 - `ActivityContent.astro`: informe de resultados de una fase de curso. **Totalmente
@@ -51,17 +54,25 @@ Recibe dos props y no tiene datos hardcodeados:
 - `tableData` (opcional): tabla (p. ej. "Diario de campo"). Si no se pasa o no
   tiene filas, la tabla no se renderiza.
 
-> Patrón: para añadir una fase nueva, crea su JSON en `src/data/json/Maestros/` y
-> una página en `src/pages/cursos/...` que importe el JSON y lo pase a
-> `ActivityContent`. No dupliques el markup.
+> Patrón: para añadir una fase nueva con evidencias completas, crea su JSON en
+> `src/data/json/Maestros/` y una página en `src/pages/cursos/...` que importe el
+> JSON y lo pase a `ActivityContent`. No dupliques el markup.
+>
+> Para páginas que solo necesitan la tabla (sin sección de evidencias), escribe la
+> página directamente en Astro importando el JSON y renderizando el markup de tabla
+> que usa `ActivityContent` (mismo esquema de estilos). Ver `simulacion.astro`.
 
 ## Datos (`src/data/json`)
 
 - Perfiles: `kimberly.json`, `kimberlyInnova.json`, `anaInnova.json`,
   `adrianaInnova.json`, `alejaInnova.json` (estructura = tipo `Profile`).
 - Navegación: `headerDefault.json`, `headerinnova.json`.
-- Fases de curso: `Maestros/fase2.json`, `Maestros/fase3.json` (estructura
-  consumida por `ActivityContent`: `activityInfo` + `tableData` opcional).
+- Fases de curso (estructura consumida por `ActivityContent`: `activityInfo` + `tableData` opcional):
+  - `Maestros/fase2.json`
+  - `Maestros/fase3.json`
+  - `Maestros/fase4.json`
+- Páginas de solo tabla (estructura: `tableData` únicamente, sin `activityInfo`):
+  - `Maestros/simulacion.json` — dos filas listas para los hrefs de los PDFs.
 
 > Hay duplicación conocida (p. ej. `kimberly.json` vs `kimberlyInnova.json`) y
 > rutas con el base path escritas a mano. Ver el plan de refactor antes de tocar.
@@ -75,7 +86,9 @@ src/pages/
 ├── index.astro                               -> /
 ├── cursos/maestros-infancias-contextos/
 │   ├── fase2.astro                           -> /cursos/maestros-infancias-contextos/fase2
-│   └── fase3.astro                           -> /cursos/maestros-infancias-contextos/fase3
+│   ├── fase3.astro                           -> /cursos/maestros-infancias-contextos/fase3
+│   ├── fase4.astro                           -> /cursos/maestros-infancias-contextos/fase4
+│   └── simulacion.astro                      -> /cursos/maestros-infancias-contextos/simulacion
 ├── labinnova/
 │   ├── index.astro                           -> /labinnova
 │   ├── integrantes/
@@ -84,6 +97,7 @@ src/pages/
 │   │   ├── adriana-hernandez-barbosa.astro
 │   │   └── alejandra-galeano.astro
 │   └── games/
+│       ├── cuento/index.astro
 │       ├── cuestionario/index.astro
 │       ├── explora-vocales/index.astro
 │       ├── exploradores/index.astro
@@ -92,12 +106,11 @@ src/pages/
 │       ├── sonido-y-vocales/index.astro
 │       ├── vocales/index.astro
 │       └── vocales-viajeras/index.astro
-└── labinnova/juegos/                         # directorio de juegos (en evolución)
 ```
 
-**Los slugs de `integrantes/`, las carpetas de `games/` y las rutas de `fase*` son
-contrato público: no renombrarlos.** Al enlazar una fase nueva desde el header,
-actualiza su `href` en `headerDefault.json`.
+**Los slugs de `integrantes/`, las carpetas de `games/` y las rutas de `fase*` y
+`simulacion` son contrato público: no renombrarlos.** Al enlazar una página nueva
+desde el header, actualiza su `href` en `headerDefault.json`.
 
 ## Tipos (`src/types`)
 
@@ -110,6 +123,9 @@ actualiza su `href` en `headerDefault.json`.
 - **Estilos:** Tailwind 4 vía utilidades; CSS scoped dentro de `.astro` cuando hace
   falta. Los tokens de color del sitio son `#6278FF`, `#D4E5F8`, `#F1E4D5`,
   `#A64B2A`, `#0C2340`.
+- **Layout sticky footer:** el `<body>` del Layout es `flex flex-col min-h-screen`
+  y el `<main>` es `flex-1`. No revertir este patrón; es necesario para páginas
+  con poco contenido.
 - **Imágenes:** hoy en `public/images` y referidas con ruta absoluta que incluye el
   base path. Usa el mismo patrón salvo que exista ya un helper de rutas.
 - **Nuevas páginas:** colócalas bajo `src/pages` respetando la jerarquía y el base
